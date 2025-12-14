@@ -1,7 +1,6 @@
-[package]
-name = "bring-me-to-rustacean-world"
-version = "0.1.0"
-edition = "2024"
-default-run="time"
-
-[dependencies]
+[workspace]
+resolver = "3"
+members = [
+    "first_service",
+    "second_service"
+]
